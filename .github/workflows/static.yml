@@ -41,3 +41,15 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  # Tell tmoessing.website to redeploy, so its /jimmy-in-the-house/ copy
+  # picks up this change. Needs the SITE_DISPATCH_TOKEN secret (a token with
+  # Contents: read and write on tmoessing/tmoessing.website).
+  notify-site:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger tmoessing.website redeploy
+        env:
+          GH_TOKEN: ${{ secrets.SITE_DISPATCH_TOKEN }}
+        run: gh api repos/tmoessing/tmoessing.website/dispatches -f event_type=jimmy-updated
