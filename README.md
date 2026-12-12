@@ -1,6 +1,6 @@
-# Jimmy in the House - PWA
+# Jimmy in the House
 
-A Progressive Web App that delivers daily quirky thoughts and insights. Built with modern web technologies and optimized for mobile installation.
+A website that delivers daily quirky thoughts and insights.
 
 ## Features
 
@@ -8,7 +8,6 @@ A Progressive Web App that delivers daily quirky thoughts and insights. Built wi
 - ⏳ **Countdown**: Live timer to the next thought; the page switches over at midnight on its own
 - 🗓️ **Past Thoughts**: See yesterday's thought, and tap to see the 4 days before it
 - 🔗 **Share Button**: Send today's thought with your phone's share sheet (copies to clipboard on desktop)
-- 📱 **PWA Support**: Install on mobile devices with native app experience
 - 🎨 **Modern UI**: Beautiful, responsive design with glassmorphism effects
 - ⚡ **Fast Loading**: Plain HTML, CSS and JS with no build step
 
@@ -18,12 +17,8 @@ A Progressive Web App that delivers daily quirky thoughts and insights. Built wi
 jimmy_in_the_house_website/
 ├── index.html              # Main HTML file
 ├── styles.css              # All CSS styles
-├── manifest.json           # PWA manifest
 ├── thoughts.txt            # Daily thoughts database
 ├── logo.jpg                # App logo
-├── icon-192.png            # 192x192 app icon
-├── icon-512.png            # 512x512 app icon
-├── icon-maskable-*.png     # Padded icons for Android adaptive shapes
 ├── apple-touch-icon.png    # 180x180 iOS home screen icon
 ├── config.js               # App settings and fallback thoughts
 └── js/                     # JavaScript modules
@@ -33,8 +28,7 @@ jimmy_in_the_house_website/
 
 ## Technical Implementation
 
-### PWA Features
-- **Web App Manifest**: Defines app metadata and installation behavior
+### Design
 - **Responsive Design**: Optimized for all screen sizes
 
 ### Architecture
@@ -43,16 +37,7 @@ jimmy_in_the_house_website/
 - **Error Handling**: Graceful fallbacks and user feedback
 
 ### Browser Support
-- Modern browsers with PWA support
-- Mobile browsers (Chrome, Safari, Firefox, Edge)
-- Desktop browsers with install capabilities
-
-## Installation
-
-1. **Clone or download** the project files
-2. **Serve from HTTPS** (required for PWA functionality)
-3. **Open in mobile browser** and use the browser menu
-4. **Choose "Add to Home Screen"** to install
+- Modern mobile and desktop browsers (Chrome, Safari, Firefox, Edge)
 
 ## Development
 
@@ -67,11 +52,6 @@ npx serve .
 # Using PHP
 php -S localhost:8000
 ```
-
-### PWA Testing
-- Use Chrome DevTools > Application tab
-- Check the Manifest panel for icon and install warnings
-- Test "Add to Home Screen" on real devices
 
 ## Customization
 
@@ -99,19 +79,6 @@ Modify CSS variables in `styles.css`:
 }
 ```
 
-### PWA Configuration
-Update `manifest.json` for app metadata:
-- Change app name and description
-- Update theme colors
-- Modify icon paths
-- Adjust display settings
-
-## Browser Compatibility
-
-| Feature | Chrome | Firefox | Safari | Edge |
-|---------|--------|---------|--------|------|
-| PWA Install | ✅ | ✅ | ✅ | ✅ |
-
 ## Performance
 
 - **Lighthouse Score**: 95+ (Performance, Accessibility, Best Practices, SEO)
@@ -135,5 +102,4 @@ This project is open source and available under the MIT License.
 
 For issues or questions:
 - Check browser console for errors
-- Verify HTTPS requirement for PWA
 - Test on actual mobile devices
